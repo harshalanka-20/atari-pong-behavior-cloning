@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+data/*
+!data/README.md
+runtime/
+*.pt
+*.pth
+*.rom
+*.bin
+*.a26
+*.mp4
+*.gif
+*.log

@@ -1,0 +1,21 @@
+{
+  "author": "Venkata Sai Harsha Lanka",
+  "source_member": "ping_pong/homework4_venkatasaiharshalanka_musaibalirahil/data/model_beh_clone.pth",
+  "source_bytes": 6752744,
+  "source_sha256": "025ee143bba946fc516b086e42a11dae73c6b600be42789c6e9d0220e7480e4c",
+  "weights": "pong_policy.safetensors",
+  "observation_shape": [
+    4,
+    84,
+    84
+  ],
+  "num_actions": 6,
+  "training_examples_total": 15261,
+  "split_seed": 42,
+  "train_fraction": 0.9,
+  "epochs_configured": 50,
+  "batch_size": 16,
+  "learning_rate": 0.0001,
+  "weights_sha256": "64bf511a40333f3bf6f1df411ffa1f154310a6ed2ee9172394948301faf82de7",
+  "weights_bytes": 6749776
+}

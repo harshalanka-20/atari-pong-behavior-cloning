@@ -1,0 +1,8 @@
+torch>=2.6
+numpy>=1.26,<3
+gymnasium>=1,<2
+ale-py>=0.10,<1
+opencv-python>=4.8
+safetensors>=0.4
+imageio>=2.34
+imageio-ffmpeg>=0.5

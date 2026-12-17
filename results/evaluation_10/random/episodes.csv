@@ -1,0 +1,11 @@
+episode,seed,reward,steps,terminated,truncated
+1,42,-21.0,822,True,False
+2,43,-20.0,991,True,False
+3,44,-21.0,910,True,False
+4,45,-21.0,876,True,False
+5,46,-21.0,908,True,False
+6,47,-21.0,810,True,False
+7,48,-19.0,1031,True,False
+8,49,-21.0,791,True,False
+9,50,-19.0,1069,True,False
+10,51,-21.0,883,True,False
